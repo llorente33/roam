@@ -1,0 +1,53 @@
+.product-grid {
+    margin-top: 120px;
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    column-gap: 70px;
+    justify-content: start;
+    margin-left: 140px;
+    margin-right: 140px;
+}
+
+.product-grid img {
+    width: 100%;
+    height: auto;
+}
+
+.product-details {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding-bottom: 5px;
+}
+
+.product-details {
+    font-size: 22px;
+}
+
+.product-details p {
+    margin-top: -7px;
+} 
+
+.price-stock-flex {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+.plot {
+    font-size: 18px;
+    text-align: justify;
+}
+
+button {
+    font-family: "EB Garamond", sans-serif;
+    font-size: 16px;
+    background-color: rgb(56, 56, 56);
+    color: rgb(255, 255, 255);
+    border: none;
+    padding: 8px 80px;
+    cursor: pointer;
+}
+
+
+

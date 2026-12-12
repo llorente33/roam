@@ -1,0 +1,42 @@
+.book-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    column-gap: 8px;
+    justify-content: stretch;
+}
+
+@media (min-width: 400px) and (max-width: 600px) {
+    .book-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media (min-width: 601px) and (max-width: 999px) {
+    .book-grid {
+        grid-template-columns: 1fr 1fr 1fr;
+    }
+}
+
+.book-piece {
+    display: grid;
+    grid-template-rows: 4fr 1fr;
+}
+
+.book-piece img {
+    width: 100%;
+}
+
+.book-details {
+    max-height: 20px;
+    display: grid;
+    grid-template-rows: 1fr 1fr;
+}
+
+.book-details p {
+    margin: 5px;
+}
+
+.hide {
+    display: none;
+}
+

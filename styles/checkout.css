@@ -1,0 +1,128 @@
+body {
+    font-size: 17px;
+}
+
+.checkout-grid {
+    margin-top: 120px;
+    display: grid;
+    grid-template-columns: 2.5fr 1fr;
+    column-gap: 60px;
+    padding-left: 120px;
+    padding-right: 120px;
+    align-self: center;
+}
+
+.payment-grid {
+    display: grid;
+    grid-template-rows: 0.5fr 100px;
+    row-gap: 20px;
+}
+
+.cart-item-details-grid {
+    display: grid; 
+    grid-template-columns:  1fr 0.7fr 1fr;
+    margin-bottom: 40px;
+    border: solid 1px rgb(255, 216, 169);
+    border-radius: 5px;
+    padding: 15px;
+}
+
+.cart-item-details-grid img {
+    max-width: 100%;
+    max-height: 280px;
+}
+
+.product-name {
+    font-weight: bold;
+    margin-bottom: 25px;
+}
+
+.product-price {
+    margin-bottom: 25px;
+}
+
+.product-quantity {
+    margin-bottom: 25px;
+}
+
+.payment-summary {
+    border: solid 1px rgb(255, 216, 169);
+    border-radius: 5px;
+    padding: 20px;
+}
+
+.select-quantity {
+    height: 25px;
+    font-family: "EB Garamond", sans-serif;
+}
+
+option {
+    font-family: "EB Garamond", sans-serif;
+}
+
+
+.delete-button {
+    margin-left: 20px;
+    height: 25px;
+    width: 60px;
+    background-color: rgb(56, 56, 56);
+    color: rgb(255, 255, 255);
+    border: none;
+    cursor: pointer;
+}
+
+.delivery-options {
+    display: grid;
+    grid-template-rows: 0.5fr 1fr 1fr 1fr;
+}
+
+
+.delivery-option {
+    display: grid;
+    grid-template-columns: 0.3fr 2fr 0.8fr;
+    align-items: center;
+}
+
+.delivery-options-title {
+    padding-left: 10px;
+}
+
+.delivery-option-date {
+    font-size: 15px;
+}
+
+.delivery-option-price {
+    font-size: 15px;
+}
+
+
+.payment-summary {
+    height: fit-content;
+    padding: 15px;
+}
+
+.payment-summary-title {
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+.payment-summary-row {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    align-content: space-around;
+    justify-items: stretch;
+    margin-bottom: 20px;
+}
+
+.continue-to-payment-button-container {
+    text-align: center;
+}
+
+.continue-to-payment-button {
+    font-size: 16px;
+    background-color: rgb(56, 56, 56);
+    color: rgb(255, 255, 255);
+    border: none;
+    padding: 8px 35px;
+    cursor: pointer;
+}

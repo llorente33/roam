@@ -1,0 +1,25 @@
+.search-wrapper {
+    display: flex;
+    width: 100%;
+    margin-left: 8px;
+}
+
+.data-search {
+    margin: auto;
+    bottom: 20px;
+    font-size: 16px;
+    border: none;
+    border-radius: 5px;
+    padding: 5px;
+}
+
+
+
+.data-search:focus::placeholder {
+    color: transparent;
+}
+
+.data-search:hover {
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.2);
+    transition: box-shadow 0.2s;
+}

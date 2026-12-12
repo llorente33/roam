@@ -1,0 +1,176 @@
+.header {
+    height: 77px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    background-color: antiquewhite;
+    top: 0;
+    position: fixed;
+    width: 100%;
+    margin-bottom: 20px;
+}
+
+@media (max-width: 600px) {
+    .header {
+        flex-direction: column;
+    }
+
+    .middle-section {
+        background-color: antiquewhite;
+    }
+
+    .right-section {
+        background-color: antiquewhite;
+    }
+}
+
+
+.left-section {
+    height: 77px;
+    display: flex;
+    align-items: stretch;
+}
+
+
+.middle-section {
+    font-size: 35px;
+}
+
+
+.right-section {
+    height: 77px;
+    display: flex;
+    align-items: stretch;
+    justify-content: space-evenly;
+}
+
+.hamburguer-menu {
+    position: relative;
+}
+
+.hamburguer-button {
+    height: 78px;
+    background: none;
+    border: none;
+    padding: 0;
+}
+
+
+.header-icon {
+    padding: 30px 40px;
+    height: 17px;
+}
+
+
+.header-icon:hover {
+    background-color: blanchedalmond;
+    cursor: pointer;
+}
+
+.middle-section a {
+    text-decoration: none;
+    color: rgb(0, 0, 0);
+}
+
+.account-menu {
+    position: relative;
+}
+
+.customer-name {
+    padding-left: 40px;
+    padding-right: 40px;
+    height: 77px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    font-family: "EB Garamond", sans-serif;
+    color: rgb(0, 0, 0);
+}
+
+.customer-name:hover {
+    background-color: blanchedalmond;
+}
+
+.dropdown-menu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    right: 0;
+    min-width: 100px;
+    background-color: blanchedalmond;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+    z-index: 100;
+}
+
+.dropdown-menu a {
+    display: block;
+    padding: 12px;
+    text-decoration: none;
+    color: rgb(0, 0, 0);
+}
+
+.dropdown-menu a:hover {
+    background-color: rgb(250, 223, 184);
+}
+
+.dropdown-menu.show {
+    display: block;
+}
+
+.cart-container {
+    display: flex;
+    align-items: center;
+    position: relative;
+}
+
+.cart-quantity {
+    position: absolute;
+    left: 60px;
+    font-size: 13px;
+    border: solid 1.5px  rgb(245, 189, 112);
+    border-radius: 4px;
+    padding: 2px;
+}
+
+nav {
+    height: 60px;
+    margin-top: 85px;
+    margin-bottom: 5px;
+}
+
+nav ul {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    justify-content: space-between;
+    place-items: center;
+    padding-left: 20px;
+    padding-right: 20px;
+}
+
+@media (max-width: 600px) {
+    nav {
+        display: none;
+    }
+}
+
+nav ul li {
+    font-size: 17px;
+    list-style-type: none;
+    display: inline-block;
+    padding: 20px 30px;
+}
+
+nav ul li:hover {
+    cursor: pointer;
+    /* text-decoration: underline; */
+}
+
+
+nav ul li a {
+    text-decoration: none;
+    color: rgb(0, 0, 0);
+}
+
